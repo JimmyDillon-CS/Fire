@@ -1,7 +1,7 @@
 /*
-  Forrest Class
+  Forest Class
 
-  The Forrest class should maintain a 2d array
+  The Forest class should maintain a 2d array
   of Land objects and set the state changing
   behvior for the Land objects.
 
@@ -66,9 +66,9 @@
         some neighbors, that is ok.
 */
 
-class Forrest {
+class Forest {
 
-  Forrest (int numRows, int numCols, int treeDensity) {
+  Forest (int numRows, int numCols, int treeDensity) {
   }//constructor
 
-}//class Forrest
+}//class Forest
